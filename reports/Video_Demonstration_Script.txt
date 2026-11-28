@@ -1,0 +1,27 @@
+CyberGuard AI – Video Demonstration Script (3–5 minutes)
+
+0:00–0:25 | Introduction
+Hello. This is CyberGuard AI, an intelligent cybersecurity assistant. The project helps students and beginners understand common cybersecurity concepts and learn practical ways to stay safe online.
+
+0:25–0:55 | Open the application
+Show the CyberGuard AI web page. Point out the title, bilingual description, example questions, and chat input. Explain that the interface is built with Streamlit.
+
+0:55–1:45 | Arabic question demonstration
+Type: "كيف أحمي حساباتي من الاختراق؟"
+Submit the question. Explain that the application receives the question, checks the cybersecurity knowledge base, and generates a response using the AI service when an API key is configured. If the service is unavailable, the local knowledge-base fallback is used.
+
+1:45–2:30 | English question demonstration
+Type: "What is phishing?"
+Show the answer and explain the topic briefly. Mention that the assistant is designed to respond in the language used by the user.
+
+2:30–3:05 | Another topic
+Ask: "What does a firewall do?" Show the response and explain that the knowledge base includes topics such as malware, passwords, MFA, public Wi-Fi, social engineering, and updates.
+
+3:05–3:40 | Conversation history
+Open the recent saved conversation section. Explain that user and assistant messages are stored locally in an SQLite database so they can be reviewed during testing and improvement.
+
+3:40–4:20 | Project structure and conclusion
+Briefly show app.py, chatbot.py, database.py, and data/knowledge_base.json. Conclude that CyberGuard AI combines a web interface, a structured knowledge base, optional AI generation, and conversation logging to support cybersecurity awareness.
+
+Recording reminder:
+Use your own screen recording while running the application. Replace this script's demonstration wording if the actual interface or results differ. Do not show the API key or any private information in the recording.

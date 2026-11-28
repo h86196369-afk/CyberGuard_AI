@@ -1,0 +1,66 @@
+[
+  {
+    "topic": "Phishing",
+    "keywords": "phishing التصيد الإلكتروني روابط رسائل احتيال email scam",
+    "description_ar": "التصيد الإلكتروني أسلوب احتيالي يحاول فيه المهاجم إقناع المستخدم بالكشف عن معلومات حساسة أو فتح رابط ضار، غالباً عبر رسالة أو موقع ينتحل جهة موثوقة.",
+    "advice_ar": "تحققي من عنوان المرسل والرابط، ولا تدخلي كلمة المرور من خلال رابط غير متوقع، وفعّلي المصادقة متعددة العوامل.",
+    "description_en": "Phishing is a social-engineering attack that tricks people into revealing sensitive information or opening harmful links, often through messages impersonating trusted organizations.",
+    "advice_en": "Verify the sender and URL, avoid signing in through unexpected links, and enable multi-factor authentication."
+  },
+  {
+    "topic": "Password Security",
+    "keywords": "password كلمة مرور كلمات المرور حساب حماية قوية",
+    "description_ar": "أمان كلمات المرور يعتمد على استخدام كلمة مرور طويلة وفريدة لكل حساب، وتجنب المعلومات الشخصية أو إعادة استخدام كلمة المرور نفسها.",
+    "advice_ar": "استخدمي عبارة مرور طويلة وفريدة، ومدير كلمات مرور موثوقاً، والمصادقة متعددة العوامل. لا تشاركي كلمة المرور مع أحد.",
+    "description_en": "Password security means using long, unique passwords for each account and avoiding personal information or password reuse.",
+    "advice_en": "Use a long unique passphrase, a reputable password manager, and multi-factor authentication. Never share your password."
+  },
+  {
+    "topic": "Malware",
+    "keywords": "malware برمجيات خبيثة virus فيروس trojan ransomware",
+    "description_ar": "البرمجيات الخبيثة هي برامج صُممت لإلحاق الضرر بالجهاز أو سرقة البيانات أو تعطيل الأنظمة. وتشمل الفيروسات وأحصنة طروادة وبرامج الفدية.",
+    "advice_ar": "حدّثي النظام والبرامج، وحمّلي التطبيقات من مصادر موثوقة، وتجنبي المرفقات المشبوهة، واستخدمي برنامج حماية موثوقاً.",
+    "description_en": "Malware is software designed to damage devices, steal data, or disrupt systems. Types include viruses, trojans, and ransomware.",
+    "advice_en": "Keep systems updated, install software from trusted sources, avoid suspicious attachments, and use reputable security software."
+  },
+  {
+    "topic": "Firewall",
+    "keywords": "firewall جدار الحماية network traffic شبكة",
+    "description_ar": "جدار الحماية نظام يراقب حركة مرور الشبكة ويسمح بها أو يمنعها وفق قواعد أمنية محددة، بهدف تقليل الاتصالات غير المصرح بها.",
+    "advice_ar": "فعّلي جدار الحماية في أجهزتك، واستخدمي إعدادات مناسبة، ولا تسمحي باتصالات أو تطبيقات غير معروفة دون التحقق منها.",
+    "description_en": "A firewall monitors network traffic and allows or blocks connections according to security rules to reduce unauthorized access.",
+    "advice_en": "Enable the firewall, use appropriate rules, and do not allow unknown applications or connections without checking them."
+  },
+  {
+    "topic": "Multi-Factor Authentication",
+    "keywords": "MFA 2FA المصادقة الثنائية التحقق متعدد العوامل",
+    "description_ar": "المصادقة متعددة العوامل تضيف خطوة تحقق إضافية إلى كلمة المرور، مثل تطبيق مصادقة أو مفتاح أمان، لتصعيب الوصول غير المصرح به.",
+    "advice_ar": "فعّلي المصادقة متعددة العوامل للحسابات المهمة، وفضّلي تطبيق المصادقة أو مفتاح الأمان عند توفره.",
+    "description_en": "Multi-factor authentication adds another verification step beyond a password, such as an authenticator app or security key.",
+    "advice_en": "Enable multi-factor authentication on important accounts and prefer an authenticator app or security key when available."
+  },
+  {
+    "topic": "Public Wi-Fi Safety",
+    "keywords": "public wifi واي فاي عام شبكة عامة",
+    "description_ar": "شبكات Wi-Fi العامة قد تكون أقل موثوقية من الشبكات الخاصة، وقد تعرّض المستخدم لمخاطر الخصوصية إذا لم ينتبه للاتصال والمواقع التي يستخدمها.",
+    "advice_ar": "تجنبي تنفيذ المعاملات الحساسة على شبكة غير موثوقة، وتأكدي من استخدام مواقع HTTPS، وأوقفي الاتصال التلقائي بالشبكات المفتوحة.",
+    "description_en": "Public Wi-Fi may be less trustworthy than a private network and can create privacy risks if users are not careful.",
+    "advice_en": "Avoid sensitive transactions on untrusted networks, check for HTTPS, and disable automatic connection to open networks."
+  },
+  {
+    "topic": "Social Engineering",
+    "keywords": "social engineering الهندسة الاجتماعية خداع انتحال",
+    "description_ar": "الهندسة الاجتماعية هي التلاعب بالأشخاص نفسياً للحصول على معلومات أو دفعهم لتنفيذ إجراء غير آمن، مثل انتحال صفة موظف دعم فني.",
+    "advice_ar": "تحققي من هوية طالب المعلومات عبر قناة رسمية، ولا تستجيبي للضغط والاستعجال، ولا تشاركي رموز التحقق.",
+    "description_en": "Social engineering manipulates people into revealing information or taking unsafe actions, for example by impersonating technical support.",
+    "advice_en": "Verify requests through official channels, be cautious of urgency or pressure, and never share verification codes."
+  },
+  {
+    "topic": "Software Updates",
+    "keywords": "updates تحديث تحديثات patch ترقيع",
+    "description_ar": "تحديثات البرامج قد تتضمن إصلاحات أمنية تعالج ثغرات يمكن استغلالها، لذلك يساعد تثبيت التحديثات على تقليل المخاطر.",
+    "advice_ar": "فعّلي التحديث التلقائي عند الإمكان، وحدّثي نظام التشغيل والمتصفح والتطبيقات والبرامج الثابتة للأجهزة.",
+    "description_en": "Software updates often include security fixes for vulnerabilities that could otherwise be exploited.",
+    "advice_en": "Enable automatic updates when practical and update the operating system, browser, applications, and device firmware."
+  }
+]
